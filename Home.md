@@ -1,5 +1,5 @@
 Welcome to the MMM-Spotify wiki!
 
-[Install]
+[[Install]]
 
-[Spotify.js]
+[[Spotify.js]]
