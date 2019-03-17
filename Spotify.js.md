@@ -27,9 +27,9 @@ config = {
 - next(cb)
 - previous(cb) 
 - search(param, cb)
-- transfer(device_id, cb) **Not yet implemented**
-- transferByName(device_name, cb) **Not yet implemented**
-- volume(param, cb) **Not yet implemented**
+- transfer(device_id, cb)
+- transferByName(device_name, cb)
+- volume(param, cb)
 
 Every `cb`[callback] is optional. This callback function will be executed after each API be called and response be returned. this function should have this structure.
 ```js
@@ -65,4 +65,15 @@ spotify.play({"context_uri":"..."})
 #### .search(param, cb)
 - `param` : See Query Parameters of https://developer.spotify.com/documentation/web-api/reference/search/search/
 - but `q` and `type` might be all you need.
+
+#### .volume(param, cb)
+- `param` : See Query Parameters of https://developer.spotify.com/documentation/web-api/reference/player/set-volume-for-users-playback/
+- `volume_percentage` will be main.
+
+#### .transfer(param, cb)
+- `param` : See Body Parameters of https://developer.spotify.com/documentation/web-api/reference/player/transfer-a-users-playback/
+- But.. it's not easy because device_id could be changed and hard to remember, so use `.transferByName` instead
+
+### .transferByName(device_name, cb)
+just put target device name. that's all.
 
