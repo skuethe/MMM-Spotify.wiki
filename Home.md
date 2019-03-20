@@ -1,1 +1,3 @@
-Welcome to the MMM-Spotify wiki!
+## Usage & Tip
+
+[[Voice control With MMM-AssistantMk2]]
