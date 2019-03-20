@@ -1,3 +1,5 @@
 ## Usage & Tip
 
-[[Voice control With MMM-AssistantMk2]]
+### Example
+- [[Voice control With MMM-AssistantMk2]]
+- [[Gesture control with MMM-GroveGesture]]
